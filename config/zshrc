@@ -493,6 +493,8 @@ fi
 export PATH="$PATH:/Users/zero/.jbcontext/bin"
 export PATH="$HOME/.local/bin:$PATH"
 export PATH="$HOME/.bun/bin:$PATH"
+export PATH="$HOME/.cargo/bin:$PATH"
+
 
 test -e "${HOME}/.iterm2_shell_integration.zsh" && source "${HOME}/.iterm2_shell_integration.zsh"
 
@@ -502,3 +504,6 @@ test -e "${HOME}/.iterm2_shell_integration.zsh" && source "${HOME}/.iterm2_shell
 
 # Cloudflare Access (ww-agent) for artifacts.mailworld.uk
 [ -f "$HOME/.config/ww/cf-access-ww-agent.env" ] && . "$HOME/.config/ww/cf-access-ww-agent.env"
+
+# opencode
+export PATH="$HOME/.opencode/bin:$PATH"
